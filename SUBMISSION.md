@@ -5,7 +5,7 @@
 - **Roll Number:** `23BCE7864`
 - **GitHub Repository Link:** `https://github.com/KatragaddaManasa/yubi.git`
 - **Docker Hub Image:** `manasa4726/fixed-income-pricer:latest`
-- **Target Commit Hash:** `<Your Commit Hash>`
+- **Target Commit Hash:** `17f88f3` (code frozen; later commits change only this file)
 
 ## 1. Problem Definition
 Price fixed-rate and zero-coupon bonds deterministically and at high throughput from term sheets and market data, honoring day-count conventions, business-day calendars, coupon schedules (including EOM and short stubs), zero-curve Z-spread valuation, rate sensitivities, and RFQ demand elasticity estimation.
