@@ -1,6 +1,6 @@
 # Problem 1 – High-Precision Bond Pricing Engine
 
-- **Candidate Name:** `Manasa Duggirala`
+- **Candidate Name:** `katragadda manasa`
 - **Institution:** `Vellore Institute of Technology, AP`
 - **Roll Number:** `23BCE7864`
 - **GitHub Repository Link:** `https://github.com/KatragaddaManasa/yubi.git`
