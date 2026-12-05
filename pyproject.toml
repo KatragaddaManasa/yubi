@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fixed-income-pricer"
+version = "0.1.0"
+description = "Deterministic bond pricing, risk analytics, zero-curve valuation, demand elasticity, and vectorized portfolio repricing."
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,105 @@
+{
+  "settlement_date": "2026-06-15",
+  "bonds": [
+    {
+      "bond_id": "UST-2031-5.25",
+      "ytm_pct": 4.920239,
+      "clean_price": 101.42,
+      "dirty_price": 101.862255,
+      "accrued_interest": 0.442255,
+      "macaulay_duration": 4.382431,
+      "modified_duration": 4.277206,
+      "convexity": 21.74926,
+      "dv01": 0.043569,
+      "curve_dirty_price": 101.10196,
+      "z_spread_bps": -17.0981
+    },
+    {
+      "bond_id": "CORP-2034-6.40",
+      "ytm_pct": 5.769699,
+      "clean_price": 103.85,
+      "dirty_price": 105.716667,
+      "accrued_interest": 1.866667,
+      "macaulay_duration": 6.131397,
+      "modified_duration": 5.959475,
+      "convexity": 44.036659,
+      "dv01": 0.063002,
+      "curve_dirty_price": 108.9526,
+      "z_spread_bps": 49.1331
+    },
+    {
+      "bond_id": "EURO-2029-4.80",
+      "ytm_pct": 5.524819,
+      "clean_price": 98.15,
+      "dirty_price": 99.15,
+      "accrued_interest": 1.0,
+      "macaulay_duration": 2.654914,
+      "modified_duration": 2.515915,
+      "convexity": 8.903358,
+      "dv01": 0.024945,
+      "curve_dirty_price": 100.461858,
+      "z_spread_bps": 49.502
+    },
+    {
+      "bond_id": "ZERO-2032",
+      "ytm_pct": 5.435816,
+      "clean_price": 74.1,
+      "dirty_price": 74.1,
+      "accrued_interest": 0.0,
+      "macaulay_duration": 5.589041,
+      "modified_duration": 5.441156,
+      "convexity": 32.254765,
+      "dv01": 0.040319,
+      "curve_dirty_price": 75.169291,
+      "z_spread_bps": 25.6346
+    },
+    {
+      "bond_id": "STUB-2028-5.75",
+      "ytm_pct": 5.462366,
+      "clean_price": 100.65,
+      "dirty_price": 100.886301,
+      "accrued_interest": 0.236301,
+      "macaulay_duration": 2.323657,
+      "modified_duration": 2.261881,
+      "convexity": 6.39372,
+      "dv01": 0.022819,
+      "curve_dirty_price": 102.178155,
+      "z_spread_bps": 54.6652
+    },
+    {
+      "bond_id": "QTR-2030-5.90",
+      "ytm_pct": 5.605147,
+      "clean_price": 101.05,
+      "dirty_price": 101.05,
+      "accrued_interest": 0.0,
+      "macaulay_duration": 3.594789,
+      "modified_duration": 3.545112,
+      "convexity": 14.318084,
+      "dv01": 0.035823,
+      "curve_dirty_price": 103.15668,
+      "z_spread_bps": 57.2657
+    }
+  ],
+  "batch_vs_scalar_max_yield_diff": 4.3021142204224816e-16,
+  "batch_dirty_prices": [
+    101.862255,
+    105.716667,
+    99.15,
+    74.1,
+    100.886301,
+    101.05
+  ],
+  "demand_elasticity": {
+    "n_obs": 10,
+    "elasticity": -3.505363,
+    "std_error": 0.031922,
+    "ci_95": [
+      -3.578975,
+      -3.43175
+    ],
+    "r_squared": 0.999337,
+    "is_elastic": true,
+    "price_cut_raises_revenue": true
+  },
+  "results_sha256_prefix": "0d2398389adafe69"
+}

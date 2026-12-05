@@ -1,0 +1,97 @@
+{
+  "settlement_date": "2026-06-15",
+  "holidays": [
+    "2026-07-03",
+    "2026-09-07",
+    "2026-11-26",
+    "2026-12-25",
+    "2027-01-01"
+  ],
+  "zero_curve": [
+    [0.25, 0.0430],
+    [0.50, 0.0442],
+    [1.00, 0.0458],
+    [2.00, 0.0475],
+    [5.00, 0.0505],
+    [10.00, 0.0532],
+    [20.00, 0.0550]
+  ],
+  "bonds": [
+    {
+      "bond_id": "UST-2031-5.25",
+      "issue_date": "2024-05-15",
+      "maturity_date": "2031-05-15",
+      "coupon_rate": 0.0525,
+      "face_value": 100.0,
+      "frequency": 2,
+      "day_count": "ACT/ACT ICMA",
+      "business_day_rule": "FOLLOWING",
+      "end_of_month": true,
+      "market_clean_price": 101.42
+    },
+    {
+      "bond_id": "CORP-2034-6.40",
+      "issue_date": "2024-02-29",
+      "maturity_date": "2034-02-28",
+      "coupon_rate": 0.0640,
+      "face_value": 100.0,
+      "frequency": 2,
+      "day_count": "30/360 US",
+      "business_day_rule": "MODIFIED_FOLLOWING",
+      "end_of_month": true,
+      "market_clean_price": 103.85
+    },
+    {
+      "bond_id": "EURO-2029-4.80",
+      "issue_date": "2024-03-31",
+      "maturity_date": "2029-03-31",
+      "coupon_rate": 0.0480,
+      "face_value": 100.0,
+      "frequency": 1,
+      "day_count": "30E/360",
+      "business_day_rule": "MODIFIED_FOLLOWING",
+      "end_of_month": true,
+      "market_clean_price": 98.15
+    },
+    {
+      "bond_id": "ZERO-2032",
+      "issue_date": "2025-01-15",
+      "maturity_date": "2032-01-15",
+      "coupon_rate": 0.0,
+      "face_value": 100.0,
+      "frequency": 0,
+      "day_count": "ACT/365F",
+      "business_day_rule": "FOLLOWING",
+      "end_of_month": false,
+      "market_clean_price": 74.10
+    },
+    {
+      "bond_id": "STUB-2028-5.75",
+      "issue_date": "2026-04-20",
+      "maturity_date": "2028-11-30",
+      "coupon_rate": 0.0575,
+      "face_value": 100.0,
+      "frequency": 2,
+      "day_count": "ACT/ACT ISDA",
+      "business_day_rule": "PRECEDING",
+      "end_of_month": true,
+      "market_clean_price": 100.65
+    },
+    {
+      "bond_id": "QTR-2030-5.90",
+      "issue_date": "2025-06-15",
+      "maturity_date": "2030-06-15",
+      "coupon_rate": 0.0590,
+      "face_value": 100.0,
+      "frequency": 4,
+      "day_count": "ACT/360",
+      "business_day_rule": "FOLLOWING",
+      "end_of_month": false,
+      "market_clean_price": 101.05
+    }
+  ],
+  "rfq_demand": {
+    "prices": [98.5, 99.0, 99.5, 100.0, 100.5, 101.0, 101.5, 102.0, 102.5, 103.0],
+    "quantities": [154.0, 151.2, 148.0, 146.1, 143.2, 141.0, 138.4, 136.2, 133.8, 131.5]
+  }
+}

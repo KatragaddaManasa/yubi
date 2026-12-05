@@ -1,0 +1,12 @@
+{
+  "n_bonds": 20000,
+  "total_cash_flows": 649197,
+  "n_ticks": 25,
+  "compile_seconds": 5.5069,
+  "pack_seconds": 0.0884,
+  "reprice_p50_ms": 13.37,
+  "reprice_p95_ms": 17.201,
+  "throughput_bonds_per_sec": 1495853.1,
+  "implied_yield_solve_seconds": 0.1351,
+  "max_yield_roundtrip_error": 6.439293542825908e-15
+}
